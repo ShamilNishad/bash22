@@ -1,3 +1,3 @@
 #!/bin/bash
-hi hi hi hi hi
-who | awk '{print $1}' | uniq | nl -w2 -s'. '
+hi hih hi hi hi hi hi
+who |
